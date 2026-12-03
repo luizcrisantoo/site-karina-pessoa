@@ -1,0 +1,9 @@
+/* Paleta da Dra. Karina: rosa da maquiagem e vinho das artes */
+:root {
+  --brand: #8c3b5c; --brand-strong: #732f4b; --brand-deep: #552237; --gold: #f6dbe5; --accent: #d27c9c; --wine: #361522; --wine-deep: #250e17;
+  --bg-1: #fdf9fa; --bg-2: #f8eef2; --bg-3: #efdde5; --bg-4: #732f4b; --bg-5: #5f263d; --bg-6: #552237; --bg-7: #3a1726;
+  --text: #2a1c22; --text-muted: #5e4a53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0dbe3; --line: #f0e3e8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
